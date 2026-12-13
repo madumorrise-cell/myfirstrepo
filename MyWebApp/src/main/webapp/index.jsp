@@ -62,7 +62,7 @@ nav{width:100%}
 
 <div class="hero" id="home">
 <div>
-<h1>Welcome to MADU online market!</h1>
+<h1>Welcome to MADU fresh meat store!</h1>
 <p>Discover amazing products at amazing prices.</p>
 <p>✨ Quality Products. Happy Shopping. ✨</p>
 <a href="#products" class="shop-btn">Shop Now →</a>
