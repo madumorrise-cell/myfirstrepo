@@ -1,245 +1,211 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Madu Finance | Digital Banking</title>
+<title>MADU STORE</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Inter,'Segoe UI',sans-serif;background:#f4f5fc;color:#20213a}
-.app{display:flex;min-height:100vh}
-.sidebar{width:245px;background:#191735;color:white;padding:30px 20px;position:fixed;height:100vh}
-.logo{font-size:25px;font-weight:800;margin-bottom:48px}
-.logo span{color:#ffb34b}
-.menu-title{color:#85839f;font-size:11px;margin:25px 12px 12px;letter-spacing:2px}
-.nav a{display:block;padding:14px 15px;color:#aaa8c3;text-decoration:none;border-radius:12px;margin:6px 0;transition:.2s}
-.nav a:hover,.nav a.active{background:linear-gradient(100deg,#7049ee,#a16af8);color:white}
-.main{margin-left:245px;width:calc(100% - 245px);padding:30px 38px}
-.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:35px;gap:15px}
-.top h1{font-size:27px}
-.top p{color:#888;margin-top:7px}
-.profile{display:flex;align-items:center;gap:12px}
-.avatar{width:43px;height:43px;border-radius:50%;background:#ffb34b;display:grid;place-items:center;font-weight:bold;color:#392451}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{padding:25px;border-radius:20px;background:white;box-shadow:0 5px 25px #2221}
-.balance{background:linear-gradient(130deg,#6846e9,#a46cf7);color:white}
-.card small{opacity:.8}
-.amount{font-size:29px;font-weight:800;margin:15px 0}
-.trend{font-size:13px;color:#36b887}
-.balance .trend{color:#d9ffd9}
-.card-icon{font-size:25px;margin-bottom:15px}
-.section{margin-top:30px}
-.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
-.section-head a{color:#7049ee;text-decoration:none;font-size:13px}
-.actions{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.action{background:white;padding:22px 10px;text-align:center;border-radius:17px;cursor:pointer;box-shadow:0 4px 18px #2221;border:1px solid #eee;transition:.2s}
-.action:hover{transform:translateY(-4px);border-color:#a16af8}
-.action div{font-size:25px;margin-bottom:10px}
-.action span{font-size:13px;font-weight:600}
-.lower{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;margin-top:30px}
-.transactions{background:white;padding:23px;border-radius:20px;overflow:hidden}
-.transaction{display:flex;align-items:center;justify-content:space-between;padding:17px 0;border-bottom:1px solid #eee;gap:10px}
-.tx-icon{width:40px;height:40px;border-radius:12px;background:#eee9ff;display:grid;place-items:center}
-.tx-info{flex:1;margin-left:12px}
-.tx-info strong{font-size:13px}
-.tx-info small{display:block;color:#999;margin-top:5px}
-.positive{color:#22a879}
-.negative{color:#e85a75}
-.side-card{background:linear-gradient(135deg,#ff9c51,#ff6b85);color:white;padding:25px;border-radius:20px;min-height:180px}
-.side-card h3{margin:15px 0}
-.side-card button{background:white;border:0;padding:11px 18px;border-radius:10px;color:#ed795c;font-weight:bold;cursor:pointer}
-.modal{display:none;position:fixed;inset:0;background:#17152c99;z-index:10;place-items:center;padding:20px}
-.modal-box{background:white;padding:30px;border-radius:20px;width:100%;max-width:390px}
-.modal-box h2{margin-bottom:20px}
-.modal-box input{width:100%;padding:13px;margin:9px 0;border:1px solid #ddd;border-radius:10px}
-.modal-box button{padding:13px;border:0;border-radius:10px;background:#7049ee;color:white;width:100%;cursor:pointer;margin-top:12px}
-.close{float:right;cursor:pointer;font-size:20px}
-@media(max-width:850px){
-.sidebar{width:75px;padding:25px 9px}
-.logo{font-size:15px;writing-mode:vertical-rl;margin-bottom:35px}
-.nav a{text-align:center;font-size:0;padding:15px 5px}
-.nav a:first-letter{font-size:19px}
-.menu-title{font-size:8px;margin:15px 0}
-.main{margin-left:75px;width:calc(100% - 75px);padding:22px 15px}
-.grid{grid-template-columns:1fr}
-.lower{grid-template-columns:1fr}
-}
-@media(max-width:520px){
-.top h1{font-size:20px}
-.actions{grid-template-columns:repeat(2,1fr)}
-.profile span{display:none}
-.amount{font-size:25px}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+body{background:#fff8fc;color:#29213b}
+header{background:linear-gradient(120deg,#721de0,#f02d91);color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:27px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:0 10px;font-weight:bold}
+button{cursor:pointer;border:0}
+.cart-btn{background:#ffcf32;color:#34204e;padding:12px 18px;border-radius:25px;font-weight:bold}
+.hero{padding:75px 8%;background:linear-gradient(120deg,#f8d7ff,#ffe4cb,#fff2a8);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:25px}
+.hero h1{font-size:45px;color:#7019c8;margin-bottom:15px}
+.hero p{font-size:18px;margin-bottom:15px}
+.hero-image{font-size:100px}
+.shop-btn,.checkout{display:inline-block;background:#ed348e;color:white;padding:14px 25px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:15px}
+section{padding:40px 6%;text-align:center}
+h2{font-size:29px;color:#711bd2;margin-bottom:25px}
+.category-list{display:flex;justify-content:center;flex-wrap:wrap;gap:15px}
+.category{background:white;padding:20px 28px;border-radius:15px;box-shadow:0 3px 12px #ddd;font-weight:bold}
+.category:hover{background:#f5e8ff}
+.search{width:100%;max-width:450px;padding:14px;border:2px solid #dfc9f9;border-radius:25px;margin-bottom:30px;outline:none}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:25px}
+.product{background:white;border-radius:18px;padding:20px;box-shadow:0 4px 15px #e7d8ef}
+.product-image{height:140px;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:75px;background:#f4e5ff;margin-bottom:15px}
+.product h3{margin-bottom:10px}
+.price{color:#ed348e;font-size:20px;font-weight:bold;margin:12px}
+.add-btn{background:#751fda;color:white;padding:12px;width:100%;border-radius:25px;font-weight:bold}
+.add-btn:hover{background:#ed348e}
+#cart{background:#f1e7ff;text-align:left}
+#cart h2{text-align:center}
+.cart-item{background:white;padding:15px;border-radius:12px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.remove-btn{background:#ff4e72;color:white;padding:9px 13px;border-radius:10px}
+.total{font-size:24px;color:#711bd2;font-weight:bold;margin-top:20px}
+footer{background:#27133e;color:white;padding:35px;text-align:center}
+footer p{margin:10px;color:#d9c9ed}
+@media(max-width:600px){
+header{justify-content:center;text-align:center}
+nav{width:100%}
+.hero h1{font-size:34px}
+.hero-image{font-size:70px}
 }
 </style>
 </head>
 <body>
-<div class="app">
-<aside class="sidebar">
-<div class="logo">MADU<span>.</span></div>
-<div class="menu-title">MAIN MENU</div>
-<nav class="nav">
-<a class="active" href="#">◈ Dashboard</a>
-<a href="#" onclick="openModal('Transfer')">⇄ Transfers</a>
-<a href="#" onclick="openModal('Deposit')">＋ Deposits</a>
-<a href="#" onclick="openModal('Withdraw')">↗ Withdraw</a>
-<a href="#">▣ My Cards</a>
-<a href="#">◷ Transactions</a>
-<div class="menu-title">GENERAL</div>
-<a href="#">⚙ Settings</a>
-<a href="#">? Help Center</a>
-<a href="#">↪ Logout</a>
-</nav>
-</aside>
 
-<main class="main">
-<header class="top">
-<div>
-<h1>Dashboard 👋</h1>
-<p>Welcome back! Here's your financial overview.</p>
-</div>
-<div class="profile">
-<div>🔔</div>
-<div class="avatar">M</div>
-<span><b>Madu User</b><br><small>Premium Account</small></span>
-</div>
+<header>
+<div class="logo">🛍️ MADU STORE</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#categories">Categories</a>
+<a href="#cart">Cart</a>
+</nav>
+<button class="cart-btn" onclick="goToCart()">🛒 Cart (<span id="cart-count">0</span>)</button>
 </header>
 
-<div class="grid">
-<div class="card balance">
-<small>Total Account Balance</small>
-<div class="amount" id="balance">$24,850.00</div>
-<div class="trend">↗ Your finances at a glance</div>
+<div class="hero" id="home">
+<div>
+<h1>Welcome to MADU STORE!</h1>
+<p>Discover amazing products at amazing prices.</p>
+<p>✨ Quality Products. Happy Shopping. ✨</p>
+<a href="#products" class="shop-btn">Shop Now →</a>
 </div>
-<div class="card">
-<div class="card-icon">💰</div>
-<small>Total Income</small>
-<div class="amount">$8,450.00</div>
-<div class="trend">↗ +12.5% this month</div>
-</div>
-<div class="card">
-<div class="card-icon">💸</div>
-<small>Total Expenses</small>
-<div class="amount">$3,250.00</div>
-<div class="trend">↘ Monthly spending</div>
-</div>
+<div class="hero-image">🛍️🎁👗</div>
 </div>
 
-<section class="section">
-<div class="section-head"><h2>Quick Actions</h2></div>
-<div class="actions">
-<div class="action" onclick="openModal('Transfer')"><div>⇄</div><span>Transfer</span></div>
-<div class="action" onclick="openModal('Deposit')"><div>💵</div><span>Deposit</span></div>
-<div class="action" onclick="openModal('Withdraw')"><div>🏧</div><span>Withdraw</span></div>
-<div class="action" onclick="alert('Card management demo')"><div>💳</div><span>My Cards</span></div>
+<section id="categories">
+<h2>Shop By Category</h2>
+<div class="category-list">
+<button class="category" onclick="filterCategory('Fashion')">👕 Fashion</button>
+<button class="category" onclick="filterCategory('Electronics')">📱 Electronics</button>
+<button class="category" onclick="filterCategory('Beauty')">💄 Beauty</button>
+<button class="category" onclick="filterCategory('Accessories')">👜 Accessories</button>
+<button class="category" onclick="filterCategory('All')">🛍️ All Products</button>
 </div>
 </section>
 
-<div class="lower">
-<section class="transactions">
-<div class="section-head"><h2>Recent Transactions</h2><a href="#">View all</a></div>
-<div id="transactions">
-<div class="transaction">
-<div class="tx-icon">🛍️</div>
-<div class="tx-info"><strong>Shopping</strong><small>Today · 10:30 AM</small></div>
-<strong class="negative">-$120.00</strong>
-</div>
-<div class="transaction">
-<div class="tx-icon">💼</div>
-<div class="tx-info"><strong>Salary Payment</strong><small>Yesterday · 9:00 AM</small></div>
-<strong class="positive">+$3,500.00</strong>
-</div>
-<div class="transaction">
-<div class="tx-icon">🍔</div>
-<div class="tx-info"><strong>Restaurant</strong><small>Yesterday · 2:15 PM</small></div>
-<strong class="negative">-$45.00</strong>
-</div>
-<div class="transaction">
-<div class="tx-icon">⚡</div>
-<div class="tx-info"><strong>Electricity Bill</strong><small>12 Dec · 11:20 AM</small></div>
-<strong class="negative">-$85.00</strong>
-</div>
-</div>
+<section id="products">
+<h2>Our Products</h2>
+<input class="search" id="search" placeholder="🔍 Search products..." oninput="searchProducts()">
+<div class="product-grid" id="product-grid"></div>
 </section>
 
-<section>
-<div class="side-card">
-<div>🌟 MADU REWARDS</div>
-<h3>Make your money work smarter.</h3>
-<p>Explore better ways to manage your money.</p><br>
-<button onclick="alert('Rewards demo coming soon!')">Explore Rewards →</button>
-</div>
-<div class="card" style="margin-top:18px">
-<small>Account Status</small>
-<h3 style="margin:13px 0;color:#20aa79">● Active</h3>
-<small>Account type: Premium</small>
-</div>
+<section id="cart">
+<h2>🛒 Your Shopping Cart</h2>
+<div id="cart-items"><p>Your cart is empty.</p></div>
+<div class="total">Total: $<span id="total">0.00</span></div>
+<button class="checkout" onclick="checkout()">Proceed to Checkout →</button>
 </section>
-</div>
-</main>
-</div>
 
-<div class="modal" id="modal">
-<div class="modal-box">
-<span class="close" onclick="closeModal()">✕</span>
-<h2 id="modalTitle">Transfer Money</h2>
-<form onsubmit="processAction(event)">
-<input id="recipient" placeholder="Recipient / Account details" required>
-<input id="money" type="number" min="0.01" step="0.01" placeholder="Amount ($)" required>
-<button type="submit" id="submitBtn">Continue</button>
-</form>
-<p style="font-size:11px;color:#999;margin-top:15px">Demo only. No real money is moved.</p>
-</div>
-</div>
+<footer>
+<h2 style="color:white">🛍️ MADU STORE</h2>
+<p>Your happiness, our priority!</p>
+<p>📧 Email: hello@madustore.com</p>
+<p>© 2026 MADU STORE. All Rights Reserved.</p>
+</footer>
 
 <script>
-let balance=24850;
-let currentAction='Transfer';
+const products=[
+{name:"Classic T-Shirt",price:25,category:"Fashion",emoji:"👕"},
+{name:"Running Sneakers",price:65,category:"Fashion",emoji:"👟"},
+{name:"Smartphone",price:250,category:"Electronics",emoji:"📱"},
+{name:"Wireless Headphones",price:55,category:"Electronics",emoji:"🎧"},
+{name:"Beauty Makeup Kit",price:35,category:"Beauty",emoji:"💄"},
+{name:"Skincare Set",price:45,category:"Beauty",emoji:"🧴"},
+{name:"Fashion Handbag",price:75,category:"Accessories",emoji:"👜"},
+{name:"Stylish Sunglasses",price:20,category:"Accessories",emoji:"🕶️"}
+];
 
-function openModal(action){
- currentAction=action;
- document.getElementById('modalTitle').textContent=action+' Money';
- document.getElementById('submitBtn').textContent=action;
- document.getElementById('modal').style.display='grid';
+let cart=[];
+let selectedCategory="All";
+
+function displayProducts(list=products){
+const grid=document.getElementById("product-grid");
+grid.innerHTML="";
+if(!list.length){
+grid.innerHTML="<p>No products found.</p>";
+return;
 }
-function closeModal(){
- document.getElementById('modal').style.display='none';
+list.forEach(product=>{
+let index=products.indexOf(product);
+grid.innerHTML+=`
+<div class="product">
+<div class="product-image">${product.emoji}</div>
+<h3>${product.name}</h3>
+<p>${product.category}</p>
+<div class="price">$${product.price.toFixed(2)}</div>
+<button class="add-btn" onclick="addToCart(${index})">Add to Cart +</button>
+</div>`;
+});
 }
-function processAction(e){
- e.preventDefault();
- let amount=Number(document.getElementById('money').value);
- let recipient=document.getElementById('recipient').value;
- if(amount<=0)return;
- if(currentAction!=='Deposit'&&amount>balance){
- alert('Insufficient demo balance!');
- return;
- }
- if(currentAction==='Deposit')balance+=amount;
- else balance-=amount;
- document.getElementById('balance').textContent='$'+balance.toLocaleString('en-US',{minimumFractionDigits:2});
- let sign=currentAction==='Deposit'?'+':'-';
- let color=currentAction==='Deposit'?'positive':'negative';
- let row=document.createElement('div');
- row.className='transaction';
- let name=document.createElement('strong');
- name.textContent=currentAction+' · '+recipient;
- let value=document.createElement('strong');
- value.className=color;
- value.textContent=sign+'$'+amount.toFixed(2);
- let info=document.createElement('div');
- info.className='tx-info';
- let time=document.createElement('small');
- time.textContent='Just now';
- info.append(name,time);
- let icon=document.createElement('div');
- icon.className='tx-icon';
- icon.textContent='💳';
- row.append(icon,info,value);
- document.getElementById('transactions').prepend(row);
- alert(currentAction+' completed in demo mode!');
- closeModal();
- e.target.reset();
+
+function addToCart(index){
+let product=products[index];
+let existing=cart.find(item=>item.name===product.name);
+if(existing){existing.quantity++;}
+else{cart.push({...product,quantity:1});}
+updateCart();
 }
+
+function updateCart(){
+let container=document.getElementById("cart-items");
+container.innerHTML="";
+let total=0,count=0;
+if(cart.length===0){
+container.innerHTML="<p>Your cart is empty.</p>";
+}
+cart.forEach((item,index)=>{
+total+=item.price*item.quantity;
+count+=item.quantity;
+container.innerHTML+=`
+<div class="cart-item">
+<div>
+<strong>${item.emoji} ${item.name}</strong>
+<p>$${item.price.toFixed(2)} × ${item.quantity}</p>
+</div>
+<button class="remove-btn" onclick="removeItem(${index})">Remove</button>
+</div>`;
+});
+document.getElementById("total").textContent=total.toFixed(2);
+document.getElementById("cart-count").textContent=count;
+}
+
+function removeItem(index){
+cart.splice(index,1);
+updateCart();
+}
+
+function searchProducts(){
+let query=document.getElementById("search").value.toLowerCase();
+let filtered=products.filter(product=>
+product.name.toLowerCase().includes(query)&&
+(selectedCategory==="All"||product.category===selectedCategory)
+);
+displayProducts(filtered);
+}
+
+function filterCategory(category){
+selectedCategory=category;
+searchProducts();
+document.getElementById("products").scrollIntoView({behavior:"smooth"});
+}
+
+function goToCart(){
+document.getElementById("cart").scrollIntoView({behavior:"smooth"});
+}
+
+function checkout(){
+if(cart.length===0){
+alert("Your shopping cart is empty!");
+return;
+}
+let total=cart.reduce((sum,item)=>sum+item.price*item.quantity,0);
+if(confirm("Your total is $"+total.toFixed(2)+". Place demo order?")){
+alert("Thank you for shopping at MADU STORE! 🎉");
+cart=[];
+updateCart();
+}
+}
+
+displayProducts();
+updateCart();
 </script>
 </body>
 </html>
