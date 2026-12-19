@@ -1,0 +1,7 @@
+name: Build and Deploy
+on: workflow_dispatch
+permissions: 
+ contents: read
+jobs:
+ build-and-deploy:
+    runs-on: ubuntu-latest
