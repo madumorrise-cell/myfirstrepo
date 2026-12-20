@@ -4,132 +4,218 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HeartMatch - Dating App</title>
+<title>Glow & Go Hair Salon</title>
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap');
+
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    background: #fff0f4;
-    color: #333;
+  font-family: 'DM Sans', sans-serif;
+  background: #fffaf5;
+  color: #27213d;
 }
 
 header {
-    background: linear-gradient(135deg, #ff416c, #ff4b2b);
-    color: white;
-    padding: 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  padding: 20px 7%;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 15px #00000010;
 }
 
 .logo {
-    font-size: 25px;
-    font-weight: bold;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.logo span {
+  color: #ff5da2;
 }
 
 nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 15px;
-}
-
-.container {
-    max-width: 450px;
-    margin: 35px auto;
-    padding: 20px;
-}
-
-h2 {
-    text-align: center;
-    margin-bottom: 20px;
-    color: #ff416c;
-}
-
-.profile {
-    background: white;
-    border-radius: 20px;
-    overflow: hidden;
-    box-shadow: 0 5px 20px #0002;
-}
-
-.profile img {
-    width: 100%;
-    height: 350px;
-    object-fit: cover;
-}
-
-.details {
-    padding: 20px;
-}
-
-.details h3 {
-    font-size: 25px;
-    margin-bottom: 8px;
-}
-
-.details p {
-    color: #777;
-    margin-bottom: 10px;
-}
-
-.buttons {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    padding: 20px;
+  text-decoration: none;
+  color: #27213d;
+  margin: 12px;
+  font-weight: 700;
 }
 
 button {
-    border: none;
-    border-radius: 50px;
-    padding: 15px 25px;
-    font-size: 18px;
-    cursor: pointer;
-    color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 23px;
+  background: linear-gradient(100deg,#ff5da2,#ff9d4d);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
 }
 
-.dislike {
-    background: #777;
+.hero {
+  min-height: 540px;
+  padding: 65px 7%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+  background: linear-gradient(120deg,#fff0f7,#f1eaff,#fff5e9);
 }
 
-.like {
-    background: #ff416c;
+.hero h1 {
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(48px,7vw,85px);
+  line-height: 1.05;
+  margin: 20px 0;
 }
 
-button:hover {
-    opacity: 0.8;
+.hero h1 span {
+  color: #ff5da2;
 }
 
-.message {
-    text-align: center;
-    color: #ff416c;
-    font-weight: bold;
-    margin-top: 15px;
-    min-height: 24px;
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #746b80;
 }
 
-.matches {
-    background: white;
-    margin-top: 25px;
-    padding: 20px;
-    border-radius: 15px;
+.hero img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 45% 45% 25px 25px;
+  box-shadow: 0 15px 35px #ff5da244;
+  animation: float 4s ease-in-out infinite;
 }
 
-.matches h3 {
-    color: #ff416c;
-    margin-bottom: 10px;
+@keyframes float {
+  50% { transform: translateY(-12px); }
+}
+
+section {
+  padding: 70px 7%;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.heading h2 {
+  font: 800 42px 'Playfair Display',serif;
+  margin: 12px;
+}
+
+.heading p {
+  color: #766d80;
+}
+
+.services, .gallery {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px #00000010;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 22px;
+}
+
+.card-content h3 {
+  margin-bottom: 10px;
+}
+
+.card-content p {
+  color: #766d80;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.price {
+  color: #ff5da2;
+  font-weight: 800;
+}
+
+.gallery-section {
+  background: #f5efff;
+}
+
+.booking {
+  background: linear-gradient(120deg,#ffeaf3,#eeeaff);
+}
+
+.booking form {
+  background: white;
+  max-width: 650px;
+  margin: auto;
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px #00000010;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0 18px;
+  border: 1px solid #e5dce9;
+  border-radius: 12px;
+  font: inherit;
+}
+
+label {
+  font-weight: bold;
+}
+
+.booking button {
+  width: 100%;
+}
+
+#message {
+  margin-top: 15px;
+  color: #23845f;
+  font-weight: bold;
 }
 
 footer {
-    text-align: center;
-    padding: 20px;
-    color: #888;
+  background: #27213d;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+@media(max-width:750px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .services, .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    display: none;
+  }
 }
 </style>
 </head>
@@ -137,132 +223,170 @@ footer {
 <body>
 
 <header>
-    <div class="logo">❤️ HeartMatch</div>
-    <nav>
-        <a href="#">Home</a>
-        <a href="#matches">Matches</a>
-    </nav>
+  <div class="logo">Glow<span>&</span>Go.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Hairstyles</a>
+    <a href="#booking">Booking</a>
+  </nav>
+  <button onclick="location.href='#booking'">Book Now</button>
 </header>
 
-<div class="container">
+<!-- HERO -->
+<section class="hero" id="home">
+  <div>
+    <h1>Good Hair.<br><span>Great Mood.</span></h1>
+    <p>
+      Welcome to Glow & Go Hair Salon!
+      Discover beautiful hairstyles, amazing colors
+      and professional hair treatments.
+      Your beauty deserves the best!
+    </p>
+    <br>
+    <button onclick="location.href='#booking'">
+      Book Your Appointment ✨
+    </button>
+  </div>
 
-    <h2>Find Your Perfect Match ❤️</h2>
+  <img
+    src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=900"
+    alt="Beautiful salon model">
+</section>
 
-    <div class="profile">
-        <img id="profileImage"
-        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600"
-        alt="Dating profile">
+<!-- SERVICES -->
+<section id="services">
+  <div class="heading">
+    <h2>Our Beauty Services</h2>
+    <p>Give your hair the love it deserves!</p>
+  </div>
 
-        <div class="details">
-            <h3 id="profileName">Sophia, 24</h3>
-            <p id="profileLocation">📍 New York, USA</p>
-            <p id="profileBio">
-                Love traveling, music, coffee and beautiful sunsets.
-            </p>
-        </div>
+  <div class="services">
 
-        <div class="buttons">
-            <button class="dislike" onclick="swipe(false)">✕</button>
-            <button class="like" onclick="swipe(true)">❤️ Like</button>
-        </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=700" alt="Haircut">
+      <div class="card-content">
+        <h3>Haircuts & Styling</h3>
+        <p>Beautiful cuts and professional styling.</p>
+        <div class="price">From $35</div>
+      </div>
     </div>
 
-    <div class="message" id="message"></div>
-
-    <div class="matches" id="matches">
-        <h3>❤️ Your Matches</h3>
-        <div id="matchList">
-            No matches yet. Start liking profiles!
-        </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=700" alt="Hair coloring">
+      <div class="card-content">
+        <h3>Hair Coloring</h3>
+        <p>Beautiful colors and stunning highlights.</p>
+        <div class="price">From $75</div>
+      </div>
     </div>
 
-</div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700" alt="Hair treatment">
+      <div class="card-content">
+        <h3>Hair Treatment</h3>
+        <p>Deep conditioning for shiny, healthy hair.</p>
+        <div class="price">From $25</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- HAIRSTYLE GALLERY -->
+<section class="gallery-section" id="gallery">
+  <div class="heading">
+    <h2>Hair Inspiration</h2>
+    <p>Find your next beautiful look!</p>
+  </div>
+
+  <div class="gallery">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700" alt="Beautiful hairstyle">
+      <div class="card-content">
+        <h3>Elegant Look</h3>
+        <p>Classy and beautiful hairstyles.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=700" alt="Fashion hairstyle">
+      <div class="card-content">
+        <h3>Modern Beauty</h3>
+        <p>Fresh, fashionable and stunning.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?w=700" alt="Curly hairstyle">
+      <div class="card-content">
+        <h3>Natural Beauty</h3>
+        <p>Beautiful texture and natural styles.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="heading">
+    <h2>Book Your Appointment</h2>
+    <p>Let's make your hair dreams come true!</p>
+  </div>
+
+  <form id="bookingForm">
+
+    <label>Your Name</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+
+    <label>Phone Number</label>
+    <input type="tel" id="phone" placeholder="Enter phone number" required>
+
+    <label>Select Service</label>
+    <select id="service">
+      <option>Haircuts & Styling</option>
+      <option>Hair Coloring</option>
+      <option>Hair Treatment</option>
+    </select>
+
+    <label>Appointment Date</label>
+    <input type="date" id="date" required>
+
+    <label>Additional Information</label>
+    <textarea id="notes" placeholder="Tell us what hairstyle you want"></textarea>
+
+    <button type="submit">Request Appointment 💖</button>
+
+    <div id="message"></div>
+  </form>
+</section>
 
 <footer>
-    © 2026 HeartMatch Dating App
+  <h2>Glow & Go Hair Salon 💇‍♀️</h2>
+  <p>Beauty, confidence and gorgeous hair!</p>
+  <p>© 2026 Glow & Go. All rights reserved.</p>
 </footer>
 
 <script>
+document.getElementById("bookingForm")
+.addEventListener("submit", function(e) {
 
-const profiles = [
-    {
-        name: "Sophia, 24",
-        location: "New York, USA",
-        bio: "Love traveling, music, coffee and beautiful sunsets.",
-        image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600"
-    },
-    {
-        name: "Emma, 26",
-        location: "Los Angeles, USA",
-        bio: "Adventure lover, foodie and movie enthusiast.",
-        image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600"
-    },
-    {
-        name: "Olivia, 25",
-        location: "Chicago, USA",
-        bio: "Enjoying life, photography and weekend trips.",
-        image: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600"
-    },
-    {
-        name: "Ava, 27",
-        location: "Miami, USA",
-        bio: "Beach lover, fitness fan and coffee addict.",
-        image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600"
-    }
-];
+  e.preventDefault();
 
-let currentProfile = 0;
-let matches = [];
+  const name = document.getElementById("name").value;
+  const service = document.getElementById("service").value;
+  const date = document.getElementById("date").value;
 
-function showProfile() {
-    if (currentProfile >= profiles.length) {
-        document.querySelector(".profile").innerHTML =
-        "<h2 style='padding:50px'>No more profiles! ❤️</h2>";
-        return;
-    }
+  document.getElementById("message").innerHTML =
+    "Thank you, " + name +
+    "! Your request for " + service +
+    " on " + date +
+    " has been received in this demo.";
 
-    const p = profiles[currentProfile];
-
-    document.getElementById("profileName").textContent = p.name;
-    document.getElementById("profileLocation").textContent = "📍 " + p.location;
-    document.getElementById("profileBio").textContent = p.bio;
-    document.getElementById("profileImage").src = p.image;
-}
-
-function swipe(liked) {
-    const p = profiles[currentProfile];
-
-    if (liked) {
-        matches.push(p);
-        document.getElementById("message").textContent =
-            "❤️ You liked " + p.name + "!";
-        updateMatches();
-    } else {
-        document.getElementById("message").textContent =
-            "Profile skipped!";
-    }
-
-    currentProfile++;
-
-    setTimeout(() => {
-        document.getElementById("message").textContent = "";
-        showProfile();
-    }, 700);
-}
-
-function updateMatches() {
-    const list = document.getElementById("matchList");
-
-    list.innerHTML = "";
-
-    matches.forEach(person => {
-        const item = document.createElement("p");
-        item.textContent = "❤️ " + person.name;
-        item.style.padding = "8px";
-        list.appendChild(item);
-    });
-}
-
+  this.reset();
+});
 </script>
 
 </body>
