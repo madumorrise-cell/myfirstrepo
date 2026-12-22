@@ -1,0 +1,48 @@
+name: Build, Scan and Deploy MyWebApp
+on:
+  workflow_dispatch:
+  push:
+    branches: [week-02]
+    paths:
+      - 'MyWebApp/src/main/java/**'
+      - '.github/workflows/quality.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build-scan-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Build and test
+        run: mvn -B -f MyWebApp/pom.xml clean verify
+
+      - name: Scan with SonarQube
+        env:
+          SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL }}
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+        run: >
+          mvn -B -f MyWebApp/pom.xml
+          org.sonarsource.scanner.maven:sonar-maven-plugin:5.9.0.7382:sonar
+          -Dsonar.qualitygate.wait=true
+
+      - name: Deploy to Tomcat
+        if: github.ref == 'refs/heads/week-02'
+        env:
+          URL: ${{ secrets.TOMCAT_URL }}
+          USERNAME: ${{ secrets.TOMCAT_USER }}
+          PASSWORD: ${{ secrets.TOMCAT_PASSWORD }}
+        run: |
+          curl -fsS --proto '=http,https' --user "$USERNAME:$PASSWORD" \
+            --upload-file MyWebApp/target/MyWebApp.war \
+            "$URL/manager/text/deploy?path=/MyWebApp&update=true" | grep '^OK -'
